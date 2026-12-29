@@ -1,0 +1,24 @@
+{
+  "split_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "widths": [
+    4,
+    8
+  ],
+  "representative": 42,
+  "sizes": {
+    "train": 1000,
+    "val": 200,
+    "test": 500
+  },
+  "depth": 2,
+  "batch": 32,
+  "epochs": 10,
+  "patience": 3,
+  "lr": 0.001,
+  "inference_repeats": 3
+}
