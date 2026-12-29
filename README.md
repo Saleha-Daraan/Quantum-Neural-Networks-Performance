@@ -157,14 +157,16 @@ Results are reported as means across three random seeds. Accuracy and Macro F1-S
 | Classical | 8 | 99.800 ± 0.000 | 0.99799 ± 0.00000 |
 | Hybrid Quantum | 8 | 99.933 ± 0.115 | 0.99933 ± 0.00116 |
 
+
 ### Computational Performance
 
 | Model | Width | Test Loss | Training Time (s) | Inference (ms/image) | Parameters |
 |---|---:|---:|---:|---:|---:|
-| Classical | 4 | 0.04509 | 0.482 | 0.00274 | 25,282 |
-| Hybrid Quantum | 4 | 0.10792 | 4.893 | 0.22077 | 25,286 |
-| Classical | 8 | 0.01711 | 0.474 | 0.00262 | 25,474 |
-| Hybrid Quantum | 8 | 0.03334 | 11.939 | 0.45374 | 25,450 |
+| Classical | 4 | 0.04509 | 1.824 | 0.01014 | 25,282 |
+| Hybrid Quantum | 4 | 0.10792 | 18.204 | 0.61190 | 25,286 |
+| Classical | 8 | 0.01711 | 1.875 | 0.00618 | 25,474 |
+| Hybrid Quantum | 8 | 0.03334 | 26.840 | 1.24757 | 25,450 |
+
 
 ## Results Visualization
 
