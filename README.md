@@ -187,32 +187,6 @@ Results are reported as means across three random seeds. Accuracy and Macro F1-S
 ![Resource Comparison](figures/resource_comparison.png)
 
 
-## Repository Structure
-
-```text
-Hybrid-Quantum-Neural-Networks/
-│
-├── Quantum_vs_Classical.ipynb
-├── README.md
-│
-├── results/
-│   ├── metrics.csv
-│   ├── summary.csv
-│   ├── paired_differences.csv
-│   ├── history.csv
-│   ├── indices.csv
-│   ├── config.json
-│   └── environment.json
-│
-└── figures/
-    ├── quantum_circuits.png
-    ├── performance_comparison.png
-    ├── learning_curves.png
-    ├── confusion_matrices.png
-    └── resource_comparison.png
-```
-
-
 ## References
 
 - [MNIST Dataset](http://yann.lecun.com/exdb/mnist/)
