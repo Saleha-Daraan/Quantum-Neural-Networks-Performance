@@ -1,5 +1,5 @@
 
-# Hybrid Quantum Neural Networks
+# Quantum-Neural-Networks-Performance
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -10,7 +10,7 @@
 
 **Developed:** 2026
 
-## Project Overview
+## Overview
 
 An experimental and educational project exploring the integration of quantum computing and classical deep learning through hybrid quantum-classical neural networks.
 
