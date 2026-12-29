@@ -186,21 +186,6 @@ Results are reported as means across three random seeds. Accuracy and Macro F1-S
 
 ![Resource Comparison](figures/resource_comparison.png)
 
-## Key Findings
-
-- Both classical and hybrid quantum models achieved high classification accuracy.
-- The 8-qubit hybrid model achieved slightly higher mean accuracy and Macro F1-Score.
-- Classical models achieved lower test loss and faster training and inference times.
-- Increasing the number of qubits increased quantum simulation costs.
-- Variational quantum circuits were successfully integrated into an end-to-end differentiable learning pipeline.
-
-## Limitations
-
-- The binary MNIST classification task is relatively simple.
-- Experiments use three random seeds on a single fixed dataset split.
-- Models are matched by feature width rather than exact parameter count.
-- Quantum experiments use statevector simulation rather than physical quantum hardware.
-- The results do not establish quantum advantage.
 
 ## Repository Structure
 
